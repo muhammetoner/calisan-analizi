@@ -15,7 +15,7 @@ Veri setinde 2445 çalışana ait aşağıdaki sütunlar bulunuyor:
 - `Telefon` — telefon numarası
 - `mail` — e-posta adresi
 
-> Not: Veri seti dosyası (`calisan_data.csv`) bu repoya dahil edilmemiştir, notebook'u çalıştırmak için aynı klasöre kendi CSV dosyanızı eklemeniz gerekir.
+Veri seti `calisan_data.csv` dosyasında, notebook ile aynı klasörde bulunuyor.
 
 ## Yapılanlar
 
@@ -49,3 +49,4 @@ R² skorlarının düşük çıkması, mevcut özelliklerin (departman, şehir, 
 ## Dosyalar
 
 - `calisan_analizi.ipynb` — analiz ve modelleme çalışmasının bulunduğu notebook
+- `calisan_data.csv` — kullanılan veri seti
