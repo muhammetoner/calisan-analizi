@@ -37,7 +37,7 @@ Veri seti `calisan_data.csv` dosyasında, notebook ile aynı klasörde bulunuyor
 | Linear Regression | ~0.107 |
 | Random Forest Regressor | ~0.089 |
 
-R² skorlarının düşük çıkması, mevcut özelliklerin (departman, şehir, telefon türü gibi) maaşı açıklamakta yetersiz kaldığını gösteriyor. Muhtemelen maaşı belirleyen asıl etkenler (kıdem, pozisyon seviyesi, performans vb.) veri setinde yer almıyor.
+R² skorlarının düşük çıkması, mevcut özelliklerin (departman, şehir, telefon türü gibi) maaşı açıklamakta yetersiz kaldığını gösteriyor. maaşı belirleyen asıl etkenler (kıdem, pozisyon seviyesi, performans vb.) veri setinde yer almıyor.
 
 ## Kullanılan Kütüphaneler
 
